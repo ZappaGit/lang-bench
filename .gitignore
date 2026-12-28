@@ -1,0 +1,16 @@
+# Python caches and test output
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Compiled binaries and bytecode (rebuild from source, see README)
+impl/cpp/wf
+impl/rust/wf
+impl/java/*.class
+legacy/cpp-2013/wf_legacy
+legacy/cpp-2013/wf_asan
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store

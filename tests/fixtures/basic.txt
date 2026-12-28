@@ -1,0 +1,2 @@
+hi! this a test file to check the wordFrequency.
+test:1
