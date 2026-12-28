@@ -2,9 +2,24 @@
 
 [Leer en español](README.es.md)
 
+[![Electrical schematic of almost 70 programming languages and precursors, from 1936 to 2026, linked by descent and influence](docs/images/lenguajes-circuito.png)](docs/images/lenguajes-circuito.png)
+
+<p align="center"><em>90 years of programming languages, drawn as a circuit. Click to enlarge (labels in Spanish).</em></p>
+
 **lang-bench** compares the same program, a word-frequency counter, written in several languages. Every implementation must produce byte-identical output for the same input, so the benchmark measures languages, not different algorithms.
 
 The contract every implementation follows is in [SPEC.md](SPEC.md): command line, tokenization rules, sort order, and output format.
+
+## The map
+
+The poster above shows where the languages in this benchmark come from. All six are on it: Python, C++, Rust, JavaScript (Node.js), Java and Ruby.
+
+- **Transistors** (large circles) are languages that amplified a whole family, such as C, Lisp or ALGOL.
+- **Diodes** mark direct descent, and **dashed lines** mark influence.
+- **Resistors** mark a gap of 20 years or more.
+- **The speaker** on the right is what plays today.
+
+It is the author's interpretation, not an exact genealogy, and dates are approximate.
 
 ## Status
 
@@ -81,6 +96,7 @@ tests/           conformance tests, fixtures, expected and golden outputs
 scripts/         implementation registry and golden-file generator
 legacy/          earlier C++ version (2013), kept for reference
 docs/articles/   articles, in en/ and es/
+docs/images/     images used in the documentation
 results/         benchmark results (empty)
 ```
 
