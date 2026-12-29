@@ -29,10 +29,10 @@ It is the author's interpretation, not an exact genealogy, and dates are approxi
 | C++17 | `impl/cpp/wf.cpp` | see below | passing |
 | Rust | `impl/rust/wf.rs` | see below | passing |
 | Node.js | `impl/node/wf.js` | none | passing |
-| Java | `impl/java/` | not written yet | failing (missing) |
+| Java | `impl/java/WordFreq.java` | `javac` (see below) | passing |
 | Ruby | `impl/ruby/` | not written yet | failing (missing) |
 
-Last test run: 40 passed, 20 failed. All 20 failures are the Java and Ruby implementations, which do not exist yet.
+Last test run: 50 passed, 10 failed. All 10 failures are the Ruby implementation, which does not exist yet.
 
 ## Usage
 
@@ -58,6 +58,7 @@ Python and Node.js run directly and need no build step.
 ```
 g++ -O2 -std=c++17 -Wall -Wextra -o impl/cpp/wf impl/cpp/wf.cpp
 rustc -C opt-level=3 -o impl/rust/wf impl/rust/wf.rs
+javac -Xlint:all -Werror -d impl/java impl/java/WordFreq.java
 ```
 
 ## Tests
@@ -86,6 +87,10 @@ Implementations whose binary or script is missing are reported as failures, not 
 python3 scripts/make_golden.py
 ```
 
+## Tracing crashes
+
+How to find where a program crashes in each language, with commands checked on this machine: [docs/crash-tracing.md](docs/crash-tracing.md) (Spanish: [docs/crash-tracing.es.md](docs/crash-tracing.es.md)).
+
 ## Layout
 
 ```
@@ -102,7 +107,6 @@ results/         benchmark results (empty)
 
 ## Known gaps
 
-- The spec refers to `impl/*/README.md` for build flags per language. Those files do not exist yet.
-- Java and Ruby implementations are missing.
+- The Ruby implementation is missing.
 - The `impl/rust/wf` binary and the `impl/cpp/wf` binary are committed build outputs, not source.
 - The repository has no commits yet.
